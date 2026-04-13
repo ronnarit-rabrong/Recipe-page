@@ -92,33 +92,33 @@ body{
 
 */
 
-.text__heading{
+.text-heading{
 	font-family: var(--ff-Young), sans-serif;
 	font-size:clamp(2.25rem, 1.75rem + 1.3333vw, 2.5rem);
 	line-height: 1;
 	color: var(--clr-neutral-900);
 }
 
-.text__subheading{
+.text-subheading{
 	font-family: var(--ff-Young), sans-serif;
 	font-size: 1.75rem;
 	line-height: 1;
 	color: var(--clr-neutral-800);
 }
 
-.text__smaller-subheading{
+.text-smaller-subheading{
 	font-size: 1.25rem;
 	font-weight: 700;
 	line-height: 1;
 	color: var(--clr-accent-800);
 }
 
-.text__body{
+.text-body{
 	font-size: 1rem;
 	color: var(--clr-neutral-600);
 }
 
-.text__body.text__body--bold{
+.text-body.text-body--bold{
 	font-weight: 700;
 	color: var(--clr-neutral-800);
 }
