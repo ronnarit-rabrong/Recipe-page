@@ -190,14 +190,12 @@ ol[role="list"] li::marker{
 	}
 }
 
-/* recipe__separator */
 .recipe__separator{
 	margin-block-end: 0;
 	border-top: 1px solid var(--clr-neutral-150);
 	border-bottom: 0;
 }
 
-/* recipe__preparation */
 .recipe__preparation{
 	display: flex;
 	flex-direction: column;
@@ -210,8 +208,7 @@ ol[role="list"] li::marker{
 .recipe__preparation ul,
 .recipe__ingredients ul,
 .recipe__instructions ol{
-	display: inline-flex;
-	flex-direction: column;
+	display: grid;
 	gap: 0.5rem;
 	margin: 0;
 	padding: 0 0 0 1.25rem;
