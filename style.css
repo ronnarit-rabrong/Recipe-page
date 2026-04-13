@@ -207,44 +207,8 @@ ol[role="list"] li::marker{
 	background-color: var(--clr-accent-50);
 }
 
-.recipe__preparation ul{
-	display: inline-flex;
-	flex-direction: column;
-	gap: 0.5rem;
-	margin: 0;
-	padding: 0 0 0 1.25rem;
-}
-
-.recipe__preparation ul li{
-	padding: 0 0 0 1.25rem;
-}
-
-/* recipe__ingredient */
-.recipe__ingredients{
-	display: flex;
-	flex-direction: column;
-	gap: 1.5rem;
-}
-
-.recipe__ingredients ul{
-	display: inline-flex;
-	flex-direction: column;
-	gap: 0.5rem;
-	margin: 0;
-	padding: 0 0 0 1.25rem;
-}
-
-.recipe__ingredients ul li{
-	padding: 0 0 0 1.25rem;
-}
-
-/* recipe__instructions */
-.recipe__instructions{
-	display: flex;
-	flex-direction: column;
-	gap: 1.5rem;
-}
-
+.recipe__preparation ul,
+.recipe__ingredients ul,
 .recipe__instructions ol{
 	display: inline-flex;
 	flex-direction: column;
@@ -253,11 +217,14 @@ ol[role="list"] li::marker{
 	padding: 0 0 0 1.25rem;
 }
 
+.recipe__preparation ul li,
+.recipe__ingredients ul li,
 .recipe__instructions ol li{
 	padding: 0 0 0 1.25rem;
 }
 
-/* recipe__nutrition */
+.recipe__ingredients,
+.recipe__instructions,
 .recipe__nutrition{
 	display: flex;
 	flex-direction: column;
